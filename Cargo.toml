@@ -1,0 +1,20 @@
+[package]
+name = "rust-forms"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+resolver = "3"
+description = "A tiny self-hosted form endpoint that stores submissions as JSON Lines"
+license = "MIT"
+repository = "https://github.com/coreyhaines31/rust-forms"
+readme = "README.md"
+
+[lib]
+name = "rust_forms"
+path = "src/lib.rs"
+
+[[bin]]
+name = "rust-forms"
+path = "src/main.rs"
+
+[dependencies]
