@@ -3,4 +3,5 @@
 //!
 //! This is the Rust version of [blood-forms](https://github.com/coreyhaines31/blood-forms).
 
+pub mod forms;
 pub mod json;
